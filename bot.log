@@ -1,0 +1,1083 @@
+2026-03-17 00:35:41,814 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:35:43,481 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:35:43,482 [INFO] ⚙️  市值范围: $1,000 ~ $10,000
+2026-03-17 00:35:43,482 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:35:43,482 [INFO] ⏱️  扫描间隔: 30s
+2026-03-17 00:35:43,482 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:35:44,984 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:36:14,987 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:36:46,152 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:37:17,564 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:37:48,926 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:38:20,276 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:38:51,753 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:39:23,247 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:39:54,740 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:40:26,258 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:40:57,718 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:41:28,949 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:42:56,009 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:42:57,320 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:42:57,320 [INFO] ⚙️  市值范围: $1,000 ~ $10,000
+2026-03-17 00:42:57,320 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:42:57,320 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:42:57,320 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:42:58,869 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:43:03,879 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:43:09,479 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:43:15,209 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:43:20,806 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:43:27,099 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:43:33,114 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:43:39,334 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:43:44,910 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:43:50,507 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:43:56,083 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:44:01,324 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:44:02,658 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:44:02,659 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:44:02,659 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:44:02,659 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:44:02,659 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:44:03,642 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:44:08,650 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:44:14,929 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:44:21,006 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:44:27,071 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:44:33,353 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:44:39,353 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:44:45,579 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:44:51,575 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:44:57,604 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:45:03,841 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:45:09,856 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:45:16,255 [INFO] 🔍 第 13 次扫链...
+2026-03-17 00:45:22,280 [INFO] 🔍 第 14 次扫链...
+2026-03-17 00:45:28,308 [INFO] 🔍 第 15 次扫链...
+2026-03-17 00:45:34,670 [INFO] 🔍 第 16 次扫链...
+2026-03-17 00:45:40,746 [INFO] 🔍 第 17 次扫链...
+2026-03-17 00:45:47,012 [INFO] 🔍 第 18 次扫链...
+2026-03-17 00:45:53,176 [INFO] 🔍 第 19 次扫链...
+2026-03-17 00:45:58,775 [INFO] 🔍 第 20 次扫链...
+2026-03-17 00:46:04,636 [INFO] 🔍 第 21 次扫链...
+2026-03-17 00:46:10,532 [INFO] 🔍 第 22 次扫链...
+2026-03-17 00:46:16,484 [INFO] 🔍 第 23 次扫链...
+2026-03-17 00:46:22,701 [INFO] 🔍 第 24 次扫链...
+2026-03-17 00:46:28,789 [INFO] 🔍 第 25 次扫链...
+2026-03-17 00:46:34,665 [INFO] 🔍 第 26 次扫链...
+2026-03-17 00:46:40,941 [INFO] 🔍 第 27 次扫链...
+2026-03-17 00:46:46,900 [INFO] 🔍 第 28 次扫链...
+2026-03-17 00:46:53,087 [INFO] 🔍 第 29 次扫链...
+2026-03-17 00:46:59,151 [INFO] 🔍 第 30 次扫链...
+2026-03-17 00:47:05,165 [INFO] 🔍 第 31 次扫链...
+2026-03-17 00:47:11,457 [INFO] 🔍 第 32 次扫链...
+2026-03-17 00:47:17,481 [INFO] 🔍 第 33 次扫链...
+2026-03-17 00:47:23,704 [INFO] 🔍 第 34 次扫链...
+2026-03-17 00:47:29,692 [INFO] 🔍 第 35 次扫链...
+2026-03-17 00:47:35,615 [INFO] 🔍 第 36 次扫链...
+2026-03-17 00:47:41,795 [INFO] 🔍 第 37 次扫链...
+2026-03-17 00:47:47,796 [INFO] 🔍 第 38 次扫链...
+2026-03-17 00:47:53,827 [INFO] 🔍 第 39 次扫链...
+2026-03-17 00:47:59,762 [INFO] 🔍 第 40 次扫链...
+2026-03-17 00:48:05,803 [INFO] 🔍 第 41 次扫链...
+2026-03-17 00:50:24,549 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:50:25,258 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:26,731 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:50:26,732 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:50:26,733 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:50:26,733 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:50:26,733 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:50:26,823 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:26,911 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:27,318 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:50:32,328 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:50:32,422 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:32,513 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:37,525 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:50:37,616 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:37,707 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:42,718 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:50:42,813 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:42,911 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:47,917 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:50:48,022 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:48,129 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:53,152 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:50:53,252 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:53,351 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:57,053 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:50:57,770 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:58,364 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:50:58,464 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:58,557 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:59,061 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:50:59,062 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:50:59,063 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:50:59,063 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:50:59,064 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:50:59,155 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:50:59,247 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:50:59,630 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:51:03,563 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:51:03,654 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:03,751 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:04,641 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:51:04,734 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:04,841 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:08,773 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:51:08,867 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:08,960 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:09,848 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:51:09,949 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:10,058 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:13,980 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:51:14,071 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:14,166 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:15,080 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:51:15,174 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:15,272 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:19,177 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:51:19,287 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:19,389 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:20,293 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:51:20,385 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:20,488 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:24,403 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:51:24,501 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:24,598 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:25,501 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:51:25,600 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:25,692 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:29,614 [INFO] 🔍 第 13 次扫链...
+2026-03-17 00:51:30,659 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:30,713 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:51:31,003 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:31,007 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:31,195 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:36,015 [INFO] 🔍 第 14 次扫链...
+2026-03-17 00:51:36,122 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:36,216 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:51:36,218 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:36,308 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:36,404 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:41,228 [INFO] 🔍 第 15 次扫链...
+2026-03-17 00:51:41,319 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:41,416 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:51:41,421 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:41,512 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:41,608 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:46,445 [INFO] 🔍 第 16 次扫链...
+2026-03-17 00:51:46,600 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:46,629 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:51:46,705 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:46,727 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:46,822 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:51,735 [INFO] 🔍 第 17 次扫链...
+2026-03-17 00:51:51,840 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:51,844 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:51:51,945 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:51,946 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:52,044 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:56,964 [INFO] 🔍 第 18 次扫链...
+2026-03-17 00:51:57,061 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:57,064 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:51:57,165 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:51:57,165 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:51:57,275 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:02,181 [INFO] 🔍 第 19 次扫链...
+2026-03-17 00:52:02,282 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:02,285 [INFO] 🔍 第 13 次扫链...
+2026-03-17 00:52:02,377 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:02,386 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:02,487 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:07,398 [INFO] 🔍 第 20 次扫链...
+2026-03-17 00:52:07,488 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:07,507 [INFO] 🔍 第 14 次扫链...
+2026-03-17 00:52:07,590 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:07,602 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:07,705 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:12,613 [INFO] 🔍 第 21 次扫链...
+2026-03-17 00:52:12,694 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:12,729 [INFO] 🔍 第 15 次扫链...
+2026-03-17 00:52:12,804 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:12,811 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:12,923 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:17,820 [INFO] 🔍 第 22 次扫链...
+2026-03-17 00:52:17,917 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:17,938 [INFO] 🔍 第 16 次扫链...
+2026-03-17 00:52:18,010 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:18,037 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:18,131 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:23,022 [INFO] 🔍 第 23 次扫链...
+2026-03-17 00:52:23,115 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:23,172 [INFO] 🔍 第 17 次扫链...
+2026-03-17 00:52:23,212 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:23,263 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:23,360 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:28,217 [INFO] 🔍 第 24 次扫链...
+2026-03-17 00:52:28,320 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:28,381 [INFO] 🔍 第 18 次扫链...
+2026-03-17 00:52:28,409 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:28,473 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:28,575 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:33,430 [INFO] 🔍 第 25 次扫链...
+2026-03-17 00:52:33,526 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:33,581 [INFO] 🔍 第 19 次扫链...
+2026-03-17 00:52:33,618 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:33,677 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:33,770 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:38,638 [INFO] 🔍 第 26 次扫链...
+2026-03-17 00:52:38,732 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:38,784 [INFO] 🔍 第 20 次扫链...
+2026-03-17 00:52:38,826 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:38,878 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:38,970 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:43,840 [INFO] 🔍 第 27 次扫链...
+2026-03-17 00:52:43,937 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:43,978 [INFO] 🔍 第 21 次扫链...
+2026-03-17 00:52:44,034 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:44,070 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:44,169 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:49,063 [INFO] 🔍 第 28 次扫链...
+2026-03-17 00:52:49,162 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:49,182 [INFO] 🔍 第 22 次扫链...
+2026-03-17 00:52:49,262 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:49,278 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:49,383 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:54,270 [INFO] 🔍 第 29 次扫链...
+2026-03-17 00:52:54,369 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:54,389 [INFO] 🔍 第 23 次扫链...
+2026-03-17 00:52:54,467 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:54,482 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:54,575 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:59,476 [INFO] 🔍 第 30 次扫链...
+2026-03-17 00:52:59,569 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:59,584 [INFO] 🔍 第 24 次扫链...
+2026-03-17 00:52:59,665 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:52:59,673 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:52:59,772 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:04,679 [INFO] 🔍 第 31 次扫链...
+2026-03-17 00:53:04,772 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:04,776 [INFO] 🔍 第 25 次扫链...
+2026-03-17 00:53:04,866 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:04,873 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:04,967 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:09,887 [INFO] 🔍 第 32 次扫链...
+2026-03-17 00:53:09,967 [INFO] 🔍 第 26 次扫链...
+2026-03-17 00:53:09,978 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:10,055 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:10,087 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:10,159 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:15,104 [INFO] 🔍 第 33 次扫链...
+2026-03-17 00:53:15,165 [INFO] 🔍 第 27 次扫链...
+2026-03-17 00:53:15,201 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:15,269 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:15,298 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:15,363 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:20,318 [INFO] 🔍 第 34 次扫链...
+2026-03-17 00:53:20,380 [INFO] 🔍 第 28 次扫链...
+2026-03-17 00:53:20,416 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:20,473 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:20,517 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:20,573 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:25,533 [INFO] 🔍 第 35 次扫链...
+2026-03-17 00:53:25,589 [INFO] 🔍 第 29 次扫链...
+2026-03-17 00:53:25,628 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:25,684 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:25,720 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:25,777 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:30,729 [INFO] 🔍 第 36 次扫链...
+2026-03-17 00:53:30,792 [INFO] 🔍 第 30 次扫链...
+2026-03-17 00:53:30,821 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:30,886 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:30,914 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:30,978 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:35,930 [INFO] 🔍 第 37 次扫链...
+2026-03-17 00:53:35,995 [INFO] 🔍 第 31 次扫链...
+2026-03-17 00:53:36,024 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:36,088 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:36,116 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:36,201 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:41,116 [INFO] 🔍 第 38 次扫链...
+2026-03-17 00:53:41,274 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:41,373 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:46,379 [INFO] 🔍 第 39 次扫链...
+2026-03-17 00:53:46,470 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:46,560 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:51,569 [INFO] 🔍 第 40 次扫链...
+2026-03-17 00:53:51,661 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:51,758 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:53:56,769 [INFO] 🔍 第 41 次扫链...
+2026-03-17 00:53:56,868 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:53:56,960 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:01,970 [INFO] 🔍 第 42 次扫链...
+2026-03-17 00:54:02,055 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:02,161 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:07,181 [INFO] 🔍 第 43 次扫链...
+2026-03-17 00:54:07,281 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:07,377 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:12,393 [INFO] 🔍 第 44 次扫链...
+2026-03-17 00:54:12,490 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:12,585 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:17,597 [INFO] 🔍 第 45 次扫链...
+2026-03-17 00:54:17,688 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:17,786 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:22,799 [INFO] 🔍 第 46 次扫链...
+2026-03-17 00:54:22,891 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:22,994 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:28,008 [INFO] 🔍 第 47 次扫链...
+2026-03-17 00:54:28,104 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:28,197 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:33,216 [INFO] 🔍 第 48 次扫链...
+2026-03-17 00:54:33,310 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:33,411 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:34,756 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:54:35,465 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:37,043 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:54:37,044 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:54:37,044 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:54:37,044 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:54:37,044 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:54:37,291 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:54:37,385 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:37,791 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:54:38,444 [INFO] 🔍 第 49 次扫链...
+2026-03-17 00:54:38,545 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:38,649 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:42,799 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:54:43,027 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:54:43,217 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:43,656 [INFO] 🔍 第 50 次扫链...
+2026-03-17 00:54:43,787 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:43,918 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:48,226 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:54:48,538 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:54:48,630 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:48,930 [INFO] 🔍 第 51 次扫链...
+2026-03-17 00:54:49,039 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:49,132 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:53,645 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:54:53,833 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:54:53,926 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:54,144 [INFO] 🔍 第 52 次扫链...
+2026-03-17 00:54:54,238 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:54,332 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:58,927 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:54:59,109 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:54:59,204 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:54:59,339 [INFO] 🔍 第 53 次扫链...
+2026-03-17 00:54:59,434 [ERROR] 扫链出错: ContractEvent.get_logs() got an unexpected keyword argument 'from_block'
+2026-03-17 00:54:59,524 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:18,156 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:55:18,721 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:20,087 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:55:20,087 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:55:20,087 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:55:20,087 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:55:20,087 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:55:20,283 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:20,376 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:20,851 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:55:25,862 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:55:26,049 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:26,143 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:31,168 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:55:31,361 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:31,452 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:36,461 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:55:36,646 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:36,734 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:41,748 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:55:41,940 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:42,037 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:47,056 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:55:47,241 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:47,335 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:52,329 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:55:52,510 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:52,600 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:55:57,608 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:55:57,805 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:55:57,910 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:02,919 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:56:03,109 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:03,206 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:08,218 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:56:08,392 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:08,491 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:13,504 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:56:13,684 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:13,781 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:18,796 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:56:18,982 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:19,069 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:24,076 [INFO] 🔍 第 13 次扫链...
+2026-03-17 00:56:24,252 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:24,358 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:29,372 [INFO] 🔍 第 14 次扫链...
+2026-03-17 00:56:29,568 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:29,659 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:34,669 [INFO] 🔍 第 15 次扫链...
+2026-03-17 00:56:34,866 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:34,955 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:39,968 [INFO] 🔍 第 16 次扫链...
+2026-03-17 00:56:40,154 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:40,244 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:45,248 [INFO] 🔍 第 17 次扫链...
+2026-03-17 00:56:45,431 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:45,524 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:50,540 [INFO] 🔍 第 18 次扫链...
+2026-03-17 00:56:50,723 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:50,814 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:56:55,823 [INFO] 🔍 第 19 次扫链...
+2026-03-17 00:56:56,010 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:56:56,100 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:57:01,114 [INFO] 🔍 第 20 次扫链...
+2026-03-17 00:57:01,299 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:57:01,391 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:57:06,413 [INFO] 🔍 第 21 次扫链...
+2026-03-17 00:57:06,601 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:57:06,695 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:07,167 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:58:07,716 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:09,029 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:58:09,029 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:58:09,029 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:58:09,029 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:58:09,029 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:58:09,225 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:09,318 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:09,737 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:58:14,745 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:58:14,935 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:15,030 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:20,050 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:58:20,245 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:20,334 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:25,349 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:58:25,550 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:25,645 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:30,662 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:58:30,853 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:30,932 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:37,113 [INFO] 🚀 BSC 狙击 Bot 启动中...
+2026-03-17 00:58:37,647 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:38,855 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:58:38,855 [INFO] ⚙️  市值范围: $4,000 ~ $90,000
+2026-03-17 00:58:38,855 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 00:58:38,855 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 00:58:38,855 [INFO] 🔍 第 1 次扫链...
+2026-03-17 00:58:39,041 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:39,118 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:39,528 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 00:58:44,543 [INFO] 🔍 第 2 次扫链...
+2026-03-17 00:58:44,736 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:44,826 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:49,836 [INFO] 🔍 第 3 次扫链...
+2026-03-17 00:58:50,029 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:50,133 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:58:55,146 [INFO] 🔍 第 4 次扫链...
+2026-03-17 00:58:55,333 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:58:55,428 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:00,443 [INFO] 🔍 第 5 次扫链...
+2026-03-17 00:59:00,625 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:00,725 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:05,738 [INFO] 🔍 第 6 次扫链...
+2026-03-17 00:59:05,923 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:06,017 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:11,022 [INFO] 🔍 第 7 次扫链...
+2026-03-17 00:59:11,206 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:11,299 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:16,312 [INFO] 🔍 第 8 次扫链...
+2026-03-17 00:59:16,499 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:16,594 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:21,599 [INFO] 🔍 第 9 次扫链...
+2026-03-17 00:59:21,784 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:21,872 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:26,888 [INFO] 🔍 第 10 次扫链...
+2026-03-17 00:59:27,080 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:27,171 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:32,189 [INFO] 🔍 第 11 次扫链...
+2026-03-17 00:59:32,372 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:32,459 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:37,479 [INFO] 🔍 第 12 次扫链...
+2026-03-17 00:59:37,658 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:37,746 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:42,757 [INFO] 🔍 第 13 次扫链...
+2026-03-17 00:59:42,946 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:43,043 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:48,055 [INFO] 🔍 第 14 次扫链...
+2026-03-17 00:59:48,239 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:48,328 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:53,346 [INFO] 🔍 第 15 次扫链...
+2026-03-17 00:59:53,547 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:53,641 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 00:59:58,660 [INFO] 🔍 第 16 次扫链...
+2026-03-17 00:59:58,849 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 00:59:58,945 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:03,958 [INFO] 🔍 第 17 次扫链...
+2026-03-17 01:00:04,146 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:04,240 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:09,256 [INFO] 🔍 第 18 次扫链...
+2026-03-17 01:00:09,440 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:09,535 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:14,544 [INFO] 🔍 第 19 次扫链...
+2026-03-17 01:00:14,740 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:14,836 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:19,849 [INFO] 🔍 第 20 次扫链...
+2026-03-17 01:00:20,051 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:20,147 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:25,152 [INFO] 🔍 第 21 次扫链...
+2026-03-17 01:00:25,343 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:25,442 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:30,458 [INFO] 🔍 第 22 次扫链...
+2026-03-17 01:00:30,650 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:30,745 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:35,757 [INFO] 🔍 第 23 次扫链...
+2026-03-17 01:00:35,951 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:36,043 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:41,074 [INFO] 🔍 第 24 次扫链...
+2026-03-17 01:00:41,260 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:41,354 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:00:46,375 [INFO] 🔍 第 25 次扫链...
+2026-03-17 01:00:46,556 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:00:46,652 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:01:45,131 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:01:45,713 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:01:46,914 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:01:46,914 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:01:46,914 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:01:46,914 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:01:47,088 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:01:47,192 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:01:52,199 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:01:52,402 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:01:52,498 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:01:57,496 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:01:57,686 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:01:57,779 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:02,795 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:02,981 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:03,076 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:08,082 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:08,285 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:08,376 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:13,386 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:13,576 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:13,675 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:18,694 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:18,907 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:18,999 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:24,006 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:24,185 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:24,282 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:29,290 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:29,478 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:29,580 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:34,588 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:34,779 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:34,872 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:39,887 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:40,068 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:40,163 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:45,178 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:45,369 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:45,460 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:50,478 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:50,681 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:50,783 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:02:55,796 [INFO] 🔍 第 14 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:02:55,991 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:02:56,090 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:01,091 [INFO] 🔍 第 15 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:01,284 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:01,376 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:06,402 [INFO] 🔍 第 16 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:06,591 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:06,689 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:11,713 [INFO] 🔍 第 17 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:11,898 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:11,997 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:17,012 [INFO] 🔍 第 18 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:17,202 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:17,298 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:22,308 [INFO] 🔍 第 19 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:22,499 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:22,587 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:27,608 [INFO] 🔍 第 20 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:27,796 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:27,888 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:32,906 [INFO] 🔍 第 21 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:33,086 [ERROR] 扫链出错: {'code': -32005, 'message': 'limit exceeded'}
+2026-03-17 01:03:33,190 [INFO] ✅ 已连接 BSC RPC: https://bsc-dataseed.binance.org/
+2026-03-17 01:03:36,970 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:03:37,906 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:03:39,247 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:03:39,248 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:03:39,248 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:03:39,249 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:44,651 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:50,053 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:03:55,426 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:00,837 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:06,232 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:11,606 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:17,012 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:22,421 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:27,820 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:33,275 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:38,683 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:44,099 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:49,496 [INFO] 🔍 第 14 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:04:54,904 [INFO] 🔍 第 15 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:00,317 [INFO] 🔍 第 16 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:06,210 [INFO] 🔍 第 17 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:11,592 [INFO] 🔍 第 18 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:16,981 [INFO] 🔍 第 19 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:22,390 [INFO] 🔍 第 20 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:27,793 [INFO] 🔍 第 21 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:33,178 [INFO] 🔍 第 22 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:38,577 [INFO] 🔍 第 23 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:43,953 [INFO] 🔍 第 24 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:49,397 [INFO] 🔍 第 25 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:05:55,098 [INFO] 🔍 第 26 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:00,510 [INFO] 🔍 第 27 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:05,899 [INFO] 🔍 第 28 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:11,302 [INFO] 🔍 第 29 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:16,688 [INFO] 🔍 第 30 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:22,078 [INFO] 🔍 第 31 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:27,490 [INFO] 🔍 第 32 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:33,197 [INFO] 🔍 第 33 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:38,757 [INFO] 🔍 第 34 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:44,231 [INFO] 🔍 第 35 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:49,905 [INFO] 🔍 第 36 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:06:55,322 [INFO] 🔍 第 37 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:00,736 [INFO] 🔍 第 38 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:06,804 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:07:07,902 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:07:09,146 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:07:09,146 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:07:09,146 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:07:09,146 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:14,632 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:20,145 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:25,535 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:30,932 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:36,315 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:41,686 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:47,104 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:52,508 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:07:57,882 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:03,278 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:08,934 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:14,314 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:19,693 [INFO] 🔍 第 14 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:25,076 [INFO] 🔍 第 15 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:30,458 [INFO] 🔍 第 16 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:35,891 [INFO] 🔍 第 17 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:41,274 [INFO] 🔍 第 18 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:46,660 [INFO] 🔍 第 19 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:52,040 [INFO] 🔍 第 20 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:08:57,428 [INFO] 🔍 第 21 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:02,818 [INFO] 🔍 第 22 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:08,199 [INFO] 🔍 第 23 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:13,590 [INFO] 🔍 第 24 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:18,980 [INFO] 🔍 第 25 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:24,368 [INFO] 🔍 第 26 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:29,760 [INFO] 🔍 第 27 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:35,164 [INFO] 🔍 第 28 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:40,567 [INFO] 🔍 第 29 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:45,961 [INFO] 🔍 第 30 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:51,327 [INFO] 🔍 第 31 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:09:56,786 [INFO] 🔍 第 32 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:02,171 [INFO] 🔍 第 33 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:07,561 [INFO] 🔍 第 34 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:12,948 [INFO] 🔍 第 35 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:18,345 [INFO] 🔍 第 36 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:23,728 [INFO] 🔍 第 37 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:29,130 [INFO] 🔍 第 38 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:34,518 [INFO] 🔍 第 39 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:39,900 [INFO] 🔍 第 40 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:45,288 [INFO] 🔍 第 41 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:50,672 [INFO] 🔍 第 42 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:10:56,062 [INFO] 🔍 第 43 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:01,449 [INFO] 🔍 第 44 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:06,841 [INFO] 🔍 第 45 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:12,219 [INFO] 🔍 第 46 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:17,626 [INFO] 🔍 第 47 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:23,025 [INFO] 🔍 第 48 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:11:28,408 [INFO] 🔍 第 49 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:26:59,683 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:27:00,593 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:27:01,829 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:27:01,829 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:27:01,829 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:27:01,829 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:07,197 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:12,567 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:17,948 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:23,345 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:28,749 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:34,129 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:39,497 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:44,879 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:50,307 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:27:55,714 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:01,100 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:06,467 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:11,843 [INFO] 🔍 第 14 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:17,199 [INFO] 🔍 第 15 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:22,578 [INFO] 🔍 第 16 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:27,954 [INFO] 🔍 第 17 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:33,315 [INFO] 🔍 第 18 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:38,711 [INFO] 🔍 第 19 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:44,096 [INFO] 🔍 第 20 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:49,482 [INFO] 🔍 第 21 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:28:54,858 [INFO] 🔍 第 22 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:00,230 [INFO] 🔍 第 23 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:05,620 [INFO] 🔍 第 24 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:10,987 [INFO] 🔍 第 25 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:16,379 [INFO] 🔍 第 26 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:21,753 [INFO] 🔍 第 27 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:27,128 [INFO] 🔍 第 28 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:32,514 [INFO] 🔍 第 29 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:37,898 [INFO] 🔍 第 30 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:43,264 [INFO] 🔍 第 31 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:48,648 [INFO] 🔍 第 32 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:54,021 [INFO] 🔍 第 33 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:29:59,390 [INFO] 🔍 第 34 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:04,777 [INFO] 🔍 第 35 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:10,194 [INFO] 🔍 第 36 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:15,583 [INFO] 🔍 第 37 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:20,946 [INFO] 🔍 第 38 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:26,368 [INFO] 🔍 第 39 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:31,735 [INFO] 🔍 第 40 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:37,124 [INFO] 🔍 第 41 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:49,643 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:30:50,539 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:30:51,680 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:30:51,680 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:30:51,680 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:30:51,680 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:30:57,097 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:02,492 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:07,885 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:13,272 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:18,681 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:24,068 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:29,462 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:34,906 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:40,304 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:45,683 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:51,089 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:56,484 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:31:56,921 [INFO] 🆕 Four.meme 新币: HEYI (HEYI)
+2026-03-17 01:31:56,922 [INFO]    CA: 0x4F6Fdfe9EA8f1baC4169CAD11171C3bBf7fB4444
+2026-03-17 01:31:56,922 [INFO]    Creator: 0x4820B639EC000C024945846b3Da2469D3851F87E
+2026-03-17 01:31:57,611 [INFO] 📢 发送新币通知: HEYI | CA: 0x4F6Fdfe9EA8f1baC4169CAD11171C3bBf7fB4444
+2026-03-17 01:31:58,524 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 400 Bad Request"
+2026-03-17 01:31:58,525 [ERROR] Telegram 发送失败: Can't parse entities: character '(' is reserved and must be escaped with the preceding '\'
+2026-03-17 01:31:58,954 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:32:03,956 [INFO] 🔍 第 14 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:09,339 [INFO] 🔍 第 15 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:14,708 [INFO] 🔍 第 16 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:20,088 [INFO] 🔍 第 17 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:25,503 [INFO] 🔍 第 18 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:30,886 [INFO] 🔍 第 19 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:36,306 [INFO] 🔍 第 20 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:41,930 [INFO] 🔍 第 21 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:47,283 [INFO] 🔍 第 22 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:52,693 [INFO] 🔍 第 23 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:32:58,068 [INFO] 🔍 第 24 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:03,446 [INFO] 🔍 第 25 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:08,830 [INFO] 🔍 第 26 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:14,226 [INFO] 🔍 第 27 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:19,622 [INFO] 🔍 第 28 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:25,015 [INFO] 🔍 第 29 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:30,397 [INFO] 🔍 第 30 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:35,769 [INFO] 🔍 第 31 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:41,548 [INFO] 🔍 第 32 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:46,929 [INFO] 🔍 第 33 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:52,316 [INFO] 🔍 第 34 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:33:57,720 [INFO] 🔍 第 35 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:03,110 [INFO] 🔍 第 36 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:08,496 [INFO] 🔍 第 37 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:13,899 [INFO] 🔍 第 38 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:19,281 [INFO] 🔍 第 39 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:24,656 [INFO] 🔍 第 40 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:30,038 [INFO] 🔍 第 41 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:35,430 [INFO] 🔍 第 42 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:40,810 [INFO] 🔍 第 43 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:46,190 [INFO] 🔍 第 44 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:51,574 [INFO] 🔍 第 45 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:56,961 [INFO] 🔍 第 46 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:34:57,347 [INFO] 🆕 Four.meme 新币: DIP (Dog in Pepsi)
+2026-03-17 01:34:57,348 [INFO]    CA: 0x3cB76997D71B2F2a21235fcC3B9f40Ea18F04444
+2026-03-17 01:34:57,348 [INFO]    Creator: 0x9741F919CdcE00324e7712c162a150DE98FF0202
+2026-03-17 01:34:57,730 [INFO] 📢 发送新币通知: DIP | CA: 0x3cB76997D71B2F2a21235fcC3B9f40Ea18F04444
+2026-03-17 01:34:59,094 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 400 Bad Request"
+2026-03-17 01:34:59,095 [ERROR] Telegram 发送失败: Can't parse entities: character '(' is reserved and must be escaped with the preceding '\'
+2026-03-17 01:34:59,516 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:35:04,531 [INFO] 🔍 第 47 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:35:09,914 [INFO] 🔍 第 48 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:35:15,294 [INFO] 🔍 第 49 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:35:15,668 [INFO] 🆕 Four.meme 新币: DIP (Dog in Pepsi)
+2026-03-17 01:35:15,669 [INFO]    CA: 0x486D1f1Bf4fd159e56a2C93489bc9cBa62c94444
+2026-03-17 01:35:15,669 [INFO]    Creator: 0xDADcA49E762abb5c904223d73388eb9DcceBa21C
+2026-03-17 01:35:16,050 [INFO] 📢 发送新币通知: DIP | CA: 0x486D1f1Bf4fd159e56a2C93489bc9cBa62c94444
+2026-03-17 01:35:16,627 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 400 Bad Request"
+2026-03-17 01:35:16,627 [ERROR] Telegram 发送失败: Can't parse entities: character '(' is reserved and must be escaped with the preceding '\'
+2026-03-17 01:35:17,031 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:36:04,085 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:36:05,030 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:36:06,356 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:36:06,356 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:36:06,356 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:36:06,356 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:11,747 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:17,148 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:22,565 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:27,967 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:33,355 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:38,738 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:44,113 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:49,503 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:36:54,883 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:00,258 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:05,639 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:11,099 [INFO] 🔍 第 13 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:16,481 [INFO] 🔍 第 14 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:21,870 [INFO] 🔍 第 15 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:27,253 [INFO] 🔍 第 16 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:32,634 [INFO] 🔍 第 17 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:37:38,007 [INFO] 🔍 第 18 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:16,346 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:38:17,274 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:38:18,542 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:38:18,543 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:38:18,544 [INFO] ⏱️  扫描间隔: 5s
+2026-03-17 01:38:18,544 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:23,940 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:29,306 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:34,695 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:40,082 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:45,471 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:50,861 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:38:56,258 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:01,653 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:07,075 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:12,499 [INFO] 🔍 第 11 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:17,901 [INFO] 🔍 第 12 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:21,352 [INFO] 🚀 BSC Four.meme 狙击 Bot 启动中...
+2026-03-17 01:39:22,305 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:39:23,672 [INFO] HTTP Request: POST https://api.telegram.org/bot8622397301:AAF0xzEG5nsHzvJ9N-_YeAQ184lFQuPHzcI/sendMessage "HTTP/1.1 200 OK"
+2026-03-17 01:39:23,672 [INFO] 🚨 报警阈值: [50.0, 100.0, 200.0]
+2026-03-17 01:39:23,672 [INFO] ⏱️  扫描间隔: 3s
+2026-03-17 01:39:23,672 [INFO] 🔍 第 1 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:27,063 [INFO] 🔍 第 2 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:27,469 [ERROR] 扫链出错: {'code': -32000, 'message': 'invalid block range params'}
+2026-03-17 01:39:27,713 [INFO] ✅ 已连接 BSC RPC: https://bsc.publicnode.com
+2026-03-17 01:39:30,735 [INFO] 🔍 第 3 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:34,125 [INFO] 🔍 第 4 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:37,519 [INFO] 🔍 第 5 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:40,901 [INFO] 🔍 第 6 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:44,305 [INFO] 🔍 第 7 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:47,686 [INFO] 🔍 第 8 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:51,089 [INFO] 🔍 第 9 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:54,470 [INFO] 🔍 第 10 次扫链... (追踪中: 0 个代币)
+2026-03-17 01:39:54,862 [INFO] 🆕 Four.meme 新币: 煎饼 (煎饼)
+2026-03-17 01:39:54,862 [INFO]    CA: 0xE7afE62Fc76Ff99988B275296dD55F4296574444
+2026-03-17 01:39:54,863 [INFO]    Creator: 0xbB5E2484C7130e6c584A92FaeCeb5432FFa50218
+2026-03-17 01:39:55,242 [INFO] 👀 静默追踪: 煎饼 | CA: 0xE7afE62Fc76Ff99988B275296dD55F4296574444
+2026-03-17 01:39:58,249 [INFO] 🔍 第 11 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:01,630 [INFO] 🔍 第 12 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:05,020 [INFO] 🔍 第 13 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:08,387 [INFO] 🔍 第 14 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:11,783 [INFO] 🔍 第 15 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:15,191 [INFO] 🔍 第 16 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:18,601 [INFO] 🔍 第 17 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:21,987 [INFO] 🔍 第 18 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:25,394 [INFO] 🔍 第 19 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:28,775 [INFO] 🔍 第 20 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:32,562 [INFO] 🔍 第 21 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:35,957 [INFO] 🔍 第 22 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:39,346 [INFO] 🔍 第 23 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:42,747 [INFO] 🔍 第 24 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:46,152 [INFO] 🔍 第 25 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:49,546 [INFO] 🔍 第 26 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:52,957 [INFO] 🔍 第 27 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:56,358 [INFO] 🔍 第 28 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:40:59,775 [INFO] 🔍 第 29 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:03,185 [INFO] 🔍 第 30 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:06,567 [INFO] 🔍 第 31 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:09,962 [INFO] 🔍 第 32 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:13,368 [INFO] 🔍 第 33 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:16,769 [INFO] 🔍 第 34 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:20,158 [INFO] 🔍 第 35 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:23,552 [INFO] 🔍 第 36 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:26,950 [INFO] 🔍 第 37 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:30,353 [INFO] 🔍 第 38 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:33,754 [INFO] 🔍 第 39 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:37,516 [INFO] 🔍 第 40 次扫链... (追踪中: 1 个代币)
+2026-03-17 01:41:37,917 [INFO] 🆕 Four.meme 新币: 骡仔🦐 (骡仔)
+2026-03-17 01:41:37,918 [INFO]    CA: 0x17441bb361AF5fC1b60AD5E4261f8306BeCA4444
+2026-03-17 01:41:37,918 [INFO]    Creator: 0x35d4567828b9388dC635d9919f2b820Ac9DD264B
+2026-03-17 01:41:38,336 [INFO] 👀 静默追踪: 骡仔🦐 | CA: 0x17441bb361AF5fC1b60AD5E4261f8306BeCA4444
+2026-03-17 01:41:41,350 [INFO] 🔍 第 41 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:44,755 [INFO] 🔍 第 42 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:48,163 [INFO] 🔍 第 43 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:51,561 [INFO] 🔍 第 44 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:54,970 [INFO] 🔍 第 45 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:58,387 [INFO] 🔍 第 46 次扫链... (追踪中: 2 个代币)
+2026-03-17 01:41:58,785 [INFO] 🆕 Four.meme 新币: 肖生狗 (肖生狗)
+2026-03-17 01:41:58,786 [INFO]    CA: 0x13c757dBb30255E05942f2Bf8407745b08954444
+2026-03-17 01:41:58,786 [INFO]    Creator: 0xbB5E2484C7130e6c584A92FaeCeb5432FFa50218
+2026-03-17 01:41:59,177 [INFO] 👀 静默追踪: 肖生狗 | CA: 0x13c757dBb30255E05942f2Bf8407745b08954444
+2026-03-17 01:42:02,177 [INFO] 🔍 第 47 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:05,565 [INFO] 🔍 第 48 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:08,957 [INFO] 🔍 第 49 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:12,364 [INFO] 🔍 第 50 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:15,754 [INFO] 🔍 第 51 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:19,438 [INFO] 🔍 第 52 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:22,823 [INFO] 🔍 第 53 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:26,768 [INFO] 🔍 第 54 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:30,187 [INFO] 🔍 第 55 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:33,953 [INFO] 🔍 第 56 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:37,357 [INFO] 🔍 第 57 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:41,132 [INFO] 🔍 第 58 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:44,525 [INFO] 🔍 第 59 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:48,313 [INFO] 🔍 第 60 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:51,725 [INFO] 🔍 第 61 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:55,545 [INFO] 🔍 第 62 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:58,962 [INFO] 🔍 第 63 次扫链... (追踪中: 3 个代币)
+2026-03-17 01:42:59,346 [INFO] 🆕 Four.meme 新币: Trumber (Trump Plumber)
+2026-03-17 01:42:59,346 [INFO]    CA: 0x44441528FEE211FCaCd4474CAf6103cBFe565F57
+2026-03-17 01:42:59,347 [INFO]    Creator: 0x4b477e8Cf54977d1132443Fe9F2CF12D909FBf27
+2026-03-17 01:42:59,739 [INFO] 👀 静默追踪: Trumber | CA: 0x44441528FEE211FCaCd4474CAf6103cBFe565F57
+2026-03-17 01:43:03,133 [INFO] 🔍 第 64 次扫链... (追踪中: 4 个代币)
+2026-03-17 01:43:03,519 [INFO] 🆕 Four.meme 新币: gayhormuz (the gay of hormuz)
+2026-03-17 01:43:03,520 [INFO]    CA: 0x9e797F53128d75637a56049be874bf1790304444
+2026-03-17 01:43:03,520 [INFO]    Creator: 0xa79D205B5bDE85767C9DCb12d83808aEC9c0d9B3
+2026-03-17 01:43:03,905 [INFO] 👀 静默追踪: gayhormuz | CA: 0x9e797F53128d75637a56049be874bf1790304444
+2026-03-17 01:43:06,913 [INFO] 🔍 第 65 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:11,093 [INFO] 🔍 第 66 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:14,496 [INFO] 🔍 第 67 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:19,069 [INFO] 🔍 第 68 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:22,485 [INFO] 🔍 第 69 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:27,028 [INFO] 🔍 第 70 次扫链... (追踪中: 5 个代币)
+2026-03-17 01:43:27,411 [INFO] 🆕 Four.meme 新币: 拳击蛙 (拳击蛙)
+2026-03-17 01:43:27,411 [INFO]    CA: 0x0eCC422615A2eb118532C6c0F2b86c2A7d1C4444
+2026-03-17 01:43:27,411 [INFO]    Creator: 0xbB5E2484C7130e6c584A92FaeCeb5432FFa50218
+2026-03-17 01:43:27,808 [INFO] 👀 静默追踪: 拳击蛙 | CA: 0x0eCC422615A2eb118532C6c0F2b86c2A7d1C4444
+2026-03-17 01:43:30,815 [INFO] 🔍 第 71 次扫链... (追踪中: 6 个代币)
+2026-03-17 01:43:35,405 [INFO] 🔍 第 72 次扫链... (追踪中: 6 个代币)
+2026-03-17 01:43:38,814 [INFO] 🔍 第 73 次扫链... (追踪中: 6 个代币)
+2026-03-17 01:43:43,789 [INFO] 🔍 第 74 次扫链... (追踪中: 6 个代币)
+2026-03-17 01:43:44,176 [INFO] 🆕 Four.meme 新币: Moumou (The Blowjob Accident)
+2026-03-17 01:43:44,176 [INFO]    CA: 0xBd092463fF2ae8d685E181d08aaE6D7BD5834444
+2026-03-17 01:43:44,176 [INFO]    Creator: 0x72F08F7F1f2E53c9A5469a8d87D708741C1BfE64
+2026-03-17 01:43:44,568 [INFO] 👀 静默追踪: Moumou | CA: 0xBd092463fF2ae8d685E181d08aaE6D7BD5834444
+2026-03-17 01:43:47,576 [INFO] 🔍 第 75 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:43:52,558 [INFO] 🔍 第 76 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:43:55,940 [INFO] 🔍 第 77 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:01,291 [INFO] 🔍 第 78 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:04,688 [INFO] 🔍 第 79 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:10,045 [INFO] 🔍 第 80 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:13,434 [INFO] 🔍 第 81 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:18,842 [INFO] 🔍 第 82 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:22,235 [INFO] 🔍 第 83 次扫链... (追踪中: 7 个代币)
+2026-03-17 01:44:22,634 [INFO] 🆕 Four.meme 新币: 宇树G1 (宇树G1)
+2026-03-17 01:44:22,634 [INFO]    CA: 0x9909ae67755e6eaC6B117D00f2339207Bf144444
+2026-03-17 01:44:22,634 [INFO]    Creator: 0x94d78F521743C7Bc582eF199615e018D2454d6a8
+2026-03-17 01:44:23,014 [INFO] 🆕 Four.meme 新币: ottie (Ottie)
+2026-03-17 01:44:23,014 [INFO]    CA: 0x9ed720F70C22023bC7778be9a9c8eb898f8f4444
+2026-03-17 01:44:23,015 [INFO]    Creator: 0x384f749c52D848B899E71E19A7eeC85C3b59d647
+2026-03-17 01:44:23,405 [INFO] 👀 静默追踪: 宇树G1 | CA: 0x9909ae67755e6eaC6B117D00f2339207Bf144444
+2026-03-17 01:44:23,405 [INFO] 👀 静默追踪: ottie | CA: 0x9ed720F70C22023bC7778be9a9c8eb898f8f4444
+2026-03-17 01:44:28,362 [INFO] 🔍 第 84 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:31,754 [INFO] 🔍 第 85 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:37,916 [INFO] 🔍 第 86 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:41,308 [INFO] 🔍 第 87 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:47,413 [INFO] 🔍 第 88 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:51,073 [INFO] 🔍 第 89 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:44:56,970 [INFO] 🔍 第 90 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:00,355 [INFO] 🔍 第 91 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:06,500 [INFO] 🔍 第 92 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:09,910 [INFO] 🔍 第 93 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:16,083 [INFO] 🔍 第 94 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:19,481 [INFO] 🔍 第 95 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:25,646 [INFO] 🔍 第 96 次扫链... (追踪中: 9 个代币)
+2026-03-17 01:45:26,019 [INFO] 🆕 Four.meme 新币: 唐某某 (One blowjob can chan)
+2026-03-17 01:45:26,021 [INFO]    CA: 0xC0D8Dc2E5c0a54A80c25240B3f7489e088644444
+2026-03-17 01:45:26,021 [INFO]    Creator: 0xA4D774A333bB49810E9C51ee708C0bFfb80b6e9d
+2026-03-17 01:45:26,404 [INFO] 👀 静默追踪: 唐某某 | CA: 0xC0D8Dc2E5c0a54A80c25240B3f7489e088644444
+2026-03-17 01:45:29,407 [INFO] 🔍 第 97 次扫链... (追踪中: 10 个代币)
+2026-03-17 01:45:35,558 [INFO] 🔍 第 98 次扫链... (追踪中: 10 个代币)
+2026-03-17 01:45:35,957 [INFO] 🆕 Four.meme 新币: 唐某某 (一次口交足以改变你的人生)
+2026-03-17 01:45:35,958 [INFO]    CA: 0xec4FbAe5a0a0D651Cb8F325C8ceEe9a052Ea4444
+2026-03-17 01:45:35,958 [INFO]    Creator: 0xa076422a3731930180576286c896574117df0451
+2026-03-17 01:45:36,338 [INFO] 👀 静默追踪: 唐某某 | CA: 0xec4FbAe5a0a0D651Cb8F325C8ceEe9a052Ea4444
+2026-03-17 01:45:39,349 [INFO] 🔍 第 99 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:45:46,020 [INFO] 🔍 第 100 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:45:49,422 [INFO] 🔍 第 101 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:45:56,295 [INFO] 🔍 第 102 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:45:59,682 [INFO] 🔍 第 103 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:06,522 [INFO] 🔍 第 104 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:09,920 [INFO] 🔍 第 105 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:16,812 [INFO] 🔍 第 106 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:20,208 [INFO] 🔍 第 107 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:27,160 [INFO] 🔍 第 108 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:30,548 [INFO] 🔍 第 109 次扫链... (追踪中: 11 个代币)
+2026-03-17 01:46:30,916 [INFO] 🆕 Four.meme 新币: pepsiDoge (pepsiDoge)
+2026-03-17 01:46:30,916 [INFO]    CA: 0x39e637fbF232E30A43078A39c3B188D90fc84444
+2026-03-17 01:46:30,916 [INFO]    Creator: 0x42Da703E7E6EDd7f3e85c5c287e61006393d42F9
+2026-03-17 01:46:31,305 [INFO] 👀 静默追踪: pepsiDoge | CA: 0x39e637fbF232E30A43078A39c3B188D90fc84444
+2026-03-17 01:46:37,879 [INFO] 🔍 第 110 次扫链... (追踪中: 12 个代币)
+2026-03-17 01:46:41,283 [INFO] 🔍 第 111 次扫链... (追踪中: 12 个代币)
+2026-03-17 01:46:48,645 [INFO] 🔍 第 112 次扫链... (追踪中: 12 个代币)
+2026-03-17 01:46:49,042 [INFO] 🆕 Four.meme 新币: OpenShell (OpenShell)
+2026-03-17 01:46:49,043 [INFO]    CA: 0x92561bb9e958C5a8799AaaB28391af99ca4E4444
+2026-03-17 01:46:49,043 [INFO]    Creator: 0xd4367bFd77Bb1EEf476Cb8E570ab1CB0A576a66D
+2026-03-17 01:46:49,446 [INFO] 🆕 Four.meme 新币: OpenShell (OpenShell)
+2026-03-17 01:46:49,447 [INFO]    CA: 0xaDe08AAB6Fc298d5eCBfbFac1b16F0DD07e34444
+2026-03-17 01:46:49,447 [INFO]    Creator: 0xd9D82b4282A03F65251E127Ea31D04d192ced297
+2026-03-17 01:46:49,838 [INFO] 🆕 Four.meme 新币: OpenShell (OpenShell)
+2026-03-17 01:46:49,839 [INFO]    CA: 0x120e773d758667e775DeC4EfA9e3755A0B054444
+2026-03-17 01:46:49,839 [INFO]    Creator: 0xB53fba5533244773967913bD8cdd07897C492719
+2026-03-17 01:46:50,235 [INFO] 🆕 Four.meme 新币: OpenShell (OpenShell)
+2026-03-17 01:46:50,235 [INFO]    CA: 0xF32978Bf4Eb47B64D230FC2782461f0b925A4444
+2026-03-17 01:46:50,235 [INFO]    Creator: 0x249F5C4C816dC95763D8a3C7A0dc8812b939b7C7
+2026-03-17 01:46:50,625 [INFO] 🆕 Four.meme 新币: 事实胜于虚构 (事实胜于虚构)
+2026-03-17 01:46:50,626 [INFO]    CA: 0x7C890290DC434A3e3757B79288400B366B164444
+2026-03-17 01:46:50,626 [INFO]    Creator: 0x10A887b8C129D6FFF4414cfd46000930BC0a5C5D
+2026-03-17 01:46:51,013 [INFO] 🆕 Four.meme 新币: 事实胜于虚构 (事实胜于虚构)
+2026-03-17 01:46:51,013 [INFO]    CA: 0x518aC68e9E4f09CA02C10E15bd20dF856B904444
+2026-03-17 01:46:51,014 [INFO]    Creator: 0x064bC046a5C630b932eAb7025999493cF4a0bE09
+2026-03-17 01:46:51,401 [INFO] 👀 静默追踪: OpenShell | CA: 0x92561bb9e958C5a8799AaaB28391af99ca4E4444
+2026-03-17 01:46:51,401 [INFO] 👀 静默追踪: OpenShell | CA: 0xaDe08AAB6Fc298d5eCBfbFac1b16F0DD07e34444
+2026-03-17 01:46:51,401 [INFO] 👀 静默追踪: OpenShell | CA: 0x120e773d758667e775DeC4EfA9e3755A0B054444
+2026-03-17 01:46:51,402 [INFO] 👀 静默追踪: OpenShell | CA: 0xF32978Bf4Eb47B64D230FC2782461f0b925A4444
+2026-03-17 01:46:51,402 [INFO] 👀 静默追踪: 事实胜于虚构 | CA: 0x7C890290DC434A3e3757B79288400B366B164444
+2026-03-17 01:46:51,402 [INFO] 👀 静默追踪: 事实胜于虚构 | CA: 0x518aC68e9E4f09CA02C10E15bd20dF856B904444
+2026-03-17 01:46:54,409 [INFO] 🔍 第 113 次扫链... (追踪中: 18 个代币)
+2026-03-17 01:46:54,803 [INFO] 🆕 Four.meme 新币: 事實勝於虛構！ (事實勝於虛構！)
+2026-03-17 01:46:54,804 [INFO]    CA: 0xF9f8F5d8E9CDA19E32F1a623bDbd96C754cc4444
+2026-03-17 01:46:54,807 [INFO]    Creator: 0x4518BD4FdAAB00f6c553cF3B0a0e454aF2b96072
+2026-03-17 01:46:55,209 [INFO] 🆕 Four.meme 新币: 事实胜于雄辩 (事实胜于雄辩)
+2026-03-17 01:46:55,209 [INFO]    CA: 0xE91BaBe45440f189473e31Ccde151Fd3B1904444
+2026-03-17 01:46:55,209 [INFO]    Creator: 0xd4367bFd77Bb1EEf476Cb8E570ab1CB0A576a66D
+2026-03-17 01:46:55,592 [INFO] 👀 静默追踪: 事實勝於虛構！ | CA: 0xF9f8F5d8E9CDA19E32F1a623bDbd96C754cc4444
+2026-03-17 01:46:55,592 [INFO] 👀 静默追踪: 事实胜于雄辩 | CA: 0xE91BaBe45440f189473e31Ccde151Fd3B1904444
+2026-03-17 01:47:03,416 [INFO] 🔍 第 114 次扫链... (追踪中: 20 个代币)
+2026-03-17 01:47:03,807 [INFO] 🆕 Four.meme 新币: 锇 (锇)
+2026-03-17 01:47:03,807 [INFO]    CA: 0x97ba7541412e01cB30cBb26c68f3709f01e84444
+2026-03-17 01:47:03,808 [INFO]    Creator: 0xa79D205B5bDE85767C9DCb12d83808aEC9c0d9B3
+2026-03-17 01:47:04,201 [INFO] 🆕 Four.meme 新币: BNF (BinFact)
+2026-03-17 01:47:04,201 [INFO]    CA: 0xB4cBBc8579651C60Ef9e0277dE261AE28DF94444
+2026-03-17 01:47:04,202 [INFO]    Creator: 0xD9bB2628B5E3fe713d5B4385094e7f4cf1Ad572a
+2026-03-17 01:47:04,584 [INFO] 👀 静默追踪: 锇 | CA: 0x97ba7541412e01cB30cBb26c68f3709f01e84444
+2026-03-17 01:47:04,586 [INFO] 👀 静默追踪: BNF | CA: 0xB4cBBc8579651C60Ef9e0277dE261AE28DF94444
+2026-03-17 01:47:07,589 [INFO] 🔍 第 115 次扫链... (追踪中: 22 个代币)
+2026-03-17 01:47:18,034 [INFO] 🔍 第 116 次扫链... (追踪中: 22 个代币)
+2026-03-17 01:47:21,428 [INFO] 🔍 第 117 次扫链... (追踪中: 22 个代币)
+2026-03-17 01:47:32,727 [INFO] 🔍 第 118 次扫链... (追踪中: 22 个代币)
